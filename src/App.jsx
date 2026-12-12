@@ -3,6 +3,7 @@
 // import DashboardCard from "./components/DashboardCard";
 import "./App.css";
 import NotFound from "./revision/NotFound";
+import AppDemo from "./revision/PropDrilling";
 // import Inventory from "./components/Inventory";
 // import ProductForm from "./components/ProductForm";
 // import EffectDemo from "./components/EffectDemo";
@@ -101,6 +102,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
+      <AppDemo />
     </BrowserRouter>
   );
 }

@@ -10,16 +10,16 @@ Develop strong full-stack development skills through consistent practice, practi
 
 ## 🛠️ Technologies
 
-| Technology  | Status                             |
-| ----------- | ---------------------------------- |
-| HTML5       | Basics                             |
-| CSS3        | Layouts and Styling                |
-| JavaScript  | Learning                           |
-| React.js    | Fundamentals and Routing Completed |
-| Node.js     | Upcoming                           |
-| Express.js  | Upcoming                           |
-| MongoDB     | Upcoming                           |
-| Material UI | Upcoming                           |
+| Technology  | Status                                |
+| ----------- | ------------------------------------- |
+| HTML5       | Basics                                |
+| CSS3        | Layouts and Styling                   |
+| JavaScript  | Learning                              |
+| React.js    | Fundamentals, Routing and Context API |
+| Node.js     | Upcoming                              |
+| Express.js  | Upcoming                              |
+| MongoDB     | Upcoming                              |
+| Material UI | Upcoming                              |
 
 ## 📚 Learning Progress
 
@@ -121,9 +121,21 @@ Develop strong full-stack development skills through consistent practice, practi
 - [x] Preserving existing query parameters using URLSearchParams
 - [x] Day 8 final assessment
 
+#### Day 9: Context API and Shared State
+
+- [x] Understanding prop drilling
+- [x] Understanding the problems caused by excessive prop drilling
+- [x] Understanding React Context API
+- [x] Creating context using createContext()
+- [x] Providing shared data using Context Provider
+- [x] Accessing context using useContext()
+- [x] Sharing state across multiple components
+- [x] Updating shared state using setState through Context
+- [x] Understanding Provider scope and component access
+- [x] Understanding how context updates trigger component re-renders
+
 #### Upcoming React Topics
 
-- [ ] Context API and prop drilling
 - [ ] useRef, useMemo and useCallback
 - [ ] Custom Hooks
 - [ ] CSS fundamentals and responsive layouts
@@ -195,6 +207,7 @@ mern-learning-journey/
 │   │   ├── InventoryRevision.jsx
 │   │   ├── ProductFormRevision.jsx
 │   │   ├── ProductApiRevision.jsx
+│   │   ├── PropDrilling.jsx
 │   │   ├── Home.jsx
 │   │   ├── Products.jsx
 │   │   ├── Orders.jsx

@@ -4,6 +4,7 @@
 import "./App.css";
 import NotFound from "./revision/NotFound";
 import AppDemo from "./revision/PropDrilling";
+import RefDemo from "./revision/RefDemo";
 // import Inventory from "./components/Inventory";
 // import ProductForm from "./components/ProductForm";
 // import EffectDemo from "./components/EffectDemo";
@@ -103,6 +104,8 @@ function App() {
         </Route>
       </Routes>
       <AppDemo />
+
+      <RefDemo />
     </BrowserRouter>
   );
 }
